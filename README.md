@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**roinetcsp/roinetcsp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ROINET & KHAN JAN SEWA KENDRA
 
-Here are some ideas to get you started:
+**आपकी डिजिटल सेवाओं का विश्वसनीय केंद्र**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Near SBI Bank, Barhni, District Siddharthnagar, Uttar Pradesh, India
+
+## हमारी सेवाएँ
+
+- CSC एवं ऑनलाइन आवेदन सहायता
+- PAN Card आवेदन सहायता
+- AEPS एवं बैंकिंग सेवाएँ
+- मनी ट्रांसफर
+- मोबाइल एवं DTH रिचार्ज
+- बिजली बिल एवं अन्य बिल भुगतान
+- प्रिंट एवं स्कैन
+- IRCTC टिकट बुकिंग सहायता
+- सरकारी योजनाओं के आवेदन में सहायता
+
+## संपर्क करें
+
+📞 मोबाइल: 9451434135  
+📞 मोबाइल: 9838191028
+
+📍 पता: SBI बैंक के पास, बढ़नी, जिला सिद्धार्थनगर, उत्तर प्रदेश
+
+## ROINET Retailer Login
+
+https://xpresso.roinet.in/
+
+## हमारा उद्देश्य
+
+ग्राहकों को विश्वसनीय सेवा, स्पष्ट शुल्क और आवेदन की सही जानकारी उपलब्ध कराना हमारा प्रयास है।
+
+**नोट:** सेवाएँ संबंधित कंपनी की अनुमति, उपलब्धता और सरकारी विभागों के नियमों के अनुसार प्रदान की जाएँगी।
+
+---
+
+© ROINET & KHAN JAN SEWA KENDRA
